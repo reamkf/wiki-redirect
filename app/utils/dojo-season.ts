@@ -36,3 +36,12 @@ export function getCurrentSeasonCount() {
 	const currentJST = getJSTDate(new Date());
 	return calculateSeasonCount(currentJST);
 }
+
+export function getCurrentJotoSeasonName() {
+	const date = getJSTDate(new Date());
+	const month = date.getUTCMonth() + 1;
+	const startMonth = month === 1 ? 12 : month - month % 2;
+	const year = date.getUTCFullYear() - (month === 1 ? 1 : 0);
+	const end = startMonth === 12 ? `${year + 1}年1月` : `${startMonth + 1}月`;
+	return `じょーとー獅子道場（${year}年${startMonth}月～${end}）`;
+}

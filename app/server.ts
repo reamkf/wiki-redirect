@@ -1,6 +1,6 @@
 import { Hono } from 'hono'
 import { getPageAddUrl, getPageHistoryUrl, getPageUrl } from 'seesaawiki-url'
-import { getCurrentSeasonCount } from './utils/dojo-season'
+import { getCurrentJotoSeasonName, getCurrentSeasonCount } from './utils/dojo-season'
 import { SEESAA_WIKI_BASE_URL } from './utils/seesaawiki-base-url'
 import { getPageEditUrl } from './utils/seesaawiki-edit-url'
 
@@ -42,6 +42,11 @@ app.get('/dojo', (c) => {
 	const dojoUrl = getPageUrl(SEESAA_WIKI_BASE_URL, `シーサーバル道場（β2-${currentCount}）`)
 
 	return c.redirect(dojoUrl)
+})
+
+app.get('/joto', (c) => {
+	const name = getCurrentJotoSeasonName()
+	return c.redirect(getPageUrl(SEESAA_WIKI_BASE_URL, name))
 })
 
 app.notFound((c) => c.redirect('/'))
