@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import UrlWithCopyButton from './components/url-with-copy-button';
+import UrlWithCopyButton from './components/url-with-copy-button.tsx';
 
 export default function About() {
 	const [pageNameInput, setPageNameInput] = useState('')

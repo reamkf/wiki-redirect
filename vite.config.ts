@@ -3,7 +3,7 @@ import { cloudflare } from '@cloudflare/vite-plugin'
 import tailwindcss from '@tailwindcss/vite'
 import { createElement } from 'react'
 import { renderToString } from 'react-dom/server'
-import About from './app/islands/about'
+import About from './app/islands/about.tsx'
 
 function prerenderIndex() {
 	return {

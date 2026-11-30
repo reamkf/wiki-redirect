@@ -1,6 +1,6 @@
 import React from 'react';
 import { useState } from 'react';
-import CustomCode from '../../components/custom-code';
+import CustomCode from '../../components/custom-code.tsx';
 import { ClipboardDocumentIcon, CheckIcon } from '@heroicons/react/24/outline';
 
 function copyToClipboard(text: string): Promise<void> {
