@@ -7,6 +7,7 @@ export default function About() {
 	const pageName = pageNameInput || 'ページ名';
 
 	const dojoPath = `/dojo`;
+	const jotoPath = `/joto`;
 	const pagePath = `/page/${pageName}`;
 	const addPath = `/add/${pageName}`;
 
@@ -53,7 +54,8 @@ export default function About() {
 						/>
 					</div>
 					<ul className="space-y-2 list-disc list-inside">
-						<li className="flex items-center">•<UrlWithCopyButton url={`${dojoPath}`}/> <span className="ml-2">: 最新の道場ページ</span></li>
+						<li className="flex items-center">•<UrlWithCopyButton url={dojoPath}/> <span className="ml-2">: 最新のシーサーバル道場ページ</span></li>
+						<li className="flex items-center">•<UrlWithCopyButton url={jotoPath}/> <span className="ml-2">: 最新のじょーとー獅子道場ページ</span></li>
 						<li className="flex items-center">•<UrlWithCopyButton url={`${pagePath}`}/> <span className="ml-2">: 指定したページ</span></li>
 						<li className="flex items-center">•<UrlWithCopyButton url={`${addPath}`}/> <span className="ml-2">: 新規作成ページ</span></li>
 					</ul>
