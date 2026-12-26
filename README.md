@@ -3,7 +3,7 @@
 ## 概要
 https://seesaawiki.jp/kemono_friends3_5ch/ のページへのリダイレクトを行うCloudflare Workerアプリケーションです。
 
-https://wiki-redirect.reamkf-strcn.workers.dev/
+https://wiki-redirect.reamkf.workers.dev/
 
 Seesaa WikiではURLのエンコードにEUC-JPを使用しているため、Discordなどに貼り付けた際に不具合が生じたり、ブラウザーの検索エンジンに登録できなかったりします。
 
